@@ -1,6 +1,6 @@
 # Termos de Serviço
 
-**Última atualização: 18 de novembro de 2026**
+**Última atualização: 28 de novembro de 2026**
 
 *Este documento é uma tradução do Terms of Service original em inglês, oferecida por conveniência. Em caso de qualquer divergência, prevalece a versão em inglês.*
 
@@ -12,10 +12,10 @@ Estes Termos de Serviço ("Termos") regem seu acesso e uso da Dazzling (o "Servi
 
 A Dazzling é um bot do Discord que permite aos administradores de servidor:
 
-- Criar, editar, organizar e compartilhar embeds personalizados (`/embed`).
+- Criar, editar, organizar e compartilhar embeds personalizados, incluindo um modo de design avançado por blocos (texto, separador, imagem/vídeo e botões, empilháveis) como alternativa aos campos clássicos do embed (`/embed`).
 - Configurar mensagens automáticas de Boas-vindas, Boost e Despedida (`/config`).
 - Configurar um canal onde a Dazzling detecta automaticamente links de convite do Discord e responde com uma mensagem de aliança/partner (`/partner`).
-- Configurar uma função de auto-cargo que atribui, e opcionalmente remove, um cargo do Discord quando alguém escreve um texto configurado em um canal designado, com uma confirmação personalizável (`/autorole`).
+- Configurar uma função de auto-cargo que atribui, e opcionalmente remove, um cargo do Discord quando alguém escreve um texto configurado, clica em um botão, ou reage com um emoji específico em um canal designado, com uma confirmação personalizável (`/autorole`).
 - Escolher o idioma em que a Dazzling se comunica com o seu servidor, espanhol ou português (`/language`). Os nomes dos comandos e os placeholders sempre permanecem em inglês, independentemente dessa configuração.
 - Ver uma lista de todos os comandos disponíveis, organizados por categoria (`/help`).
 
@@ -52,7 +52,7 @@ Você é o único responsável por qualquer conteúdo que criar ou configurar us
 
 ## 5. Doações
 
-Podemos oferecer uma forma para que os usuários apoiem voluntariamente o desenvolvimento da Dazzling através do Patreon. As doações são totalmente opcionais, não são necessárias para usar nenhuma funcionalidade da Dazzling, e — a menos que indiquemos o contrário no momento de uma campanha de doação específica — não dão acesso a funcionalidades ou capacidades adicionais dentro do bot. As doações são processadas pelo Patreon e estão sujeitas aos próprios termos, políticas e práticas de reembolso do Patreon; nós não controlamos nem processamos os pagamentos diretamente.
+Podemos oferecer uma forma para que os usuários apoiem voluntariamente o desenvolvimento da Dazzling através do Patreon. As doações são totalmente opcionais, não são necessárias para usar nenhuma funcionalidade da Dazzling, e - a menos que indiquemos o contrário no momento de uma campanha de doação específica - não dão acesso a funcionalidades ou capacidades adicionais dentro do bot. As doações são processadas pelo Patreon e estão sujeitas aos próprios termos, políticas e práticas de reembolso do Patreon; nós não controlamos nem processamos os pagamentos diretamente.
 
 ---
 
@@ -60,7 +60,7 @@ Podemos oferecer uma forma para que os usuários apoiem voluntariamente o desenv
 
 O nome "Dazzling", sua marca associada, e seu código-fonte pertencem ao Desenvolvedor, exceto quaisquer componentes de terceiros (como a API do Discord ou bibliotecas de código aberto) usados para construí-la, que continuam sendo propriedade de seus respectivos donos.
 
-A arte do ícone e do banner da Dazzling foi criada pelo artista **matshko**, que mantém todos os direitos sobre elas. Este crédito é dado aqui em reconhecimento a esse trabalho. Reutilizar, modificar ou redistribuir essa arte fora da Dazzling — para qualquer outro projeto, produto ou finalidade — requer a permissão separada do artista.
+A arte do ícone e do banner da Dazzling foi criada pelo artista **matshko**, que mantém todos os direitos sobre elas. Este crédito é dado aqui em reconhecimento a esse trabalho. Reutilizar, modificar ou redistribuir essa arte fora da Dazzling - para qualquer outro projeto, produto ou finalidade - requer a permissão separada do artista.
 
 Estes Termos não concedem a você nenhuma licença para usar o nome, a marca, ou a arte do ícone/banner da Dazzling fora do uso normal do Serviço.
 

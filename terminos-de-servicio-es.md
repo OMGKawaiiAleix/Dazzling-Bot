@@ -52,7 +52,7 @@ Eres el único responsable de cualquier contenido que crees o configures usando 
 
 ## 5. Donaciones
 
-Podemos ofrecer una forma para que los usuarios apoyen voluntariamente el desarrollo de Dazzling a través de Patreon. Las donaciones son completamente opcionales, no son necesarias para usar ninguna función de Dazzling, y — a menos que indiquemos lo contrario al momento de una campaña de donación específica — no otorgan acceso a funciones o capacidades adicionales dentro del bot. Las donaciones las procesa Patreon y están sujetas a sus propios términos, políticas y prácticas de reembolso; nosotros no controlamos ni procesamos los pagos directamente.
+Podemos ofrecer una forma para que los usuarios apoyen voluntariamente el desarrollo de Dazzling a través de Patreon. Las donaciones son completamente opcionales, no son necesarias para usar ninguna función de Dazzling, y - a menos que indiquemos lo contrario al momento de una campaña de donación específica - no otorgan acceso a funciones o capacidades adicionales dentro del bot. Las donaciones las procesa Patreon y están sujetas a sus propios términos, políticas y prácticas de reembolso; nosotros no controlamos ni procesamos los pagos directamente.
 
 ---
 
@@ -60,7 +60,7 @@ Podemos ofrecer una forma para que los usuarios apoyen voluntariamente el desarr
 
 El nombre "Dazzling", su marca asociada, y su código fuente son propiedad del Desarrollador, excepto por cualquier componente de terceros (como la API de Discord o bibliotecas de código abierto) usado para construirlo, que sigue siendo propiedad de sus respectivos dueños.
 
-El arte del ícono y del banner de Dazzling fue creado por el artista **matshko**, quien conserva todos los derechos sobre ellos. Este crédito se incluye aquí en reconocimiento a ese trabajo. Reutilizar, modificar o redistribuir este arte fuera de Dazzling — para cualquier otro proyecto, producto o propósito — requiere el permiso por separado del artista.
+El arte del ícono y del banner de Dazzling fue creado por el artista **matshko**, quien conserva todos los derechos sobre ellos. Este crédito se incluye aquí en reconocimiento a ese trabajo. Reutilizar, modificar o redistribuir este arte fuera de Dazzling - para cualquier otro proyecto, producto o propósito - requiere el permiso por separado del artista.
 
 Estos Términos no te otorgan ninguna licencia para usar el nombre, la marca, o el arte del ícono/banner de Dazzling fuera del uso normal del Servicio.
 

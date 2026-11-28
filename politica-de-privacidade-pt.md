@@ -1,6 +1,6 @@
 # Política de Privacidade
 
-**Última atualização: 18 de novembro de 2026**
+**Última atualização: 28 de novembro de 2026**
 
 *Este documento é uma tradução do Privacy Policy original em inglês, oferecida por conveniência. Em caso de qualquer divergência, prevalece a versão em inglês.*
 
@@ -20,9 +20,9 @@ Coletamos apenas as informações estritamente necessárias para que as funciona
 
 Quando um administrador de servidor usa comandos como `/embed create`, `/embed edit`, `/config`, `/partner message`, ou `/autorole`, a Dazzling armazena o conteúdo que essa pessoa digita ou seleciona, incluindo:
 
-- O texto e as configurações de embeds personalizados: título, descrição, cor, nome/ícone do autor, texto/ícone do footer, URLs de imagem e miniatura, texto de campos, rótulos e URLs de botões, e o nome interno/pasta usados para organizá-los.
+- O texto e as configurações de embeds personalizados: título, descrição, cor, nome/ícone do autor, texto/ícone do footer, URLs de imagem e miniatura, texto de campos, rótulos e URLs de botões, e o nome interno/pasta usados para organizá-los. Isso também inclui, quando um administrador de servidor escolhe usá-lo, o conteúdo do modo de design avançado por blocos: a lista ordenada de blocos (texto, separador, imagem/vídeo, ou o marcador de linha de botões) e sua configuração individual (o conteúdo de texto, as URLs e descrições de imagem/vídeo, o estilo do separador).
 - Qual embed e qual canal estão vinculados às funcionalidades de Boas-vindas, Boost, Despedida, ou Partner (alianças).
-- Para a funcionalidade de auto-cargo (`/autorole`): o texto gatilho configurado, e a mensagem de confirmação própria que você configurar (seu próprio texto, ou uma referência a um dos seus embeds salvos).
+- Para a funcionalidade de auto-cargo (`/autorole`): o texto gatilho configurado (modo gatilho por texto), o rótulo e/ou emoji do botão configurado (modo gatilho por botão), ou o emoji de reação configurado (modo gatilho por reação); e a mensagem de confirmação própria que você configurar (seu próprio texto, ou uma referência a um dos seus embeds salvos).
 
 Esse conteúdo é escrito voluntariamente pelo administrador do servidor para configurar o comportamento do bot. Nós não geramos, sugerimos, nem alteramos esse conteúdo.
 
@@ -34,6 +34,7 @@ Para que as funcionalidades acima funcionem por servidor e por usuário, armazen
 - O ID do usuário do Discord que criou ou é dono de um embed salvo, ou que configurou uma funcionalidade.
 - O ID do canal do Discord escolhido para uma funcionalidade (ex: onde deve ser enviada uma mensagem de boas-vindas, um alerta de aliança, ou onde é detectado o texto gatilho do auto-cargo).
 - O(s) ID(s) do(s) cargo(s) do Discord configurados para a funcionalidade de auto-cargo (o cargo a atribuir, e, se configurado, o cargo a remover).
+- Para configurações de auto-cargo por botão ou reação, o ID da mensagem que a própria Dazzling publica, para saber qual mensagem vigiar por cliques ou reações.
 - O idioma de resposta (espanhol ou português) que um servidor escolheu com `/language`.
 
 Nós **não** armazenamos nomes reais, e-mails, números de telefone, nem endereços físicos. De início, não temos acesso a essa informação através da API do Discord.
@@ -46,13 +47,14 @@ Alguns contadores numéricos são gerados e armazenados automaticamente, sem que
 
 ### 1.4 Informações Processadas Temporariamente (Não Armazenadas)
 
-Algumas informações são lidas ou usadas por um momento para montar uma mensagem, e depois são descartadas — nunca são gravadas em nosso banco de dados:
+Algumas informações são lidas ou usadas por um momento para montar uma mensagem, e depois são descartadas - nunca são gravadas em nosso banco de dados:
 
 - **Informações do membro no momento de um evento**: quando alguém entra em um servidor (Boas-vindas), dá boost nele (Boost), sai dele (Despedida), cola um link de convite em um canal de alianças configurado (Partner), ou escreve o texto gatilho configurado para a funcionalidade de auto-cargo, usamos brevemente o nome de usuário, tag, menção e URL do avatar dessa pessoa no Discord para preencher os placeholders (ex: `{{user.name}}`) da mensagem que o administrador do servidor projetou. Essa informação é usada só para montar essa mensagem e é descartada imediatamente depois.
 - **Conteúdo de mensagens só nos canais de "Partner" e de auto-cargo**: se um administrador de servidor configurar um canal com `/partner channel` ou configurar o canal da funcionalidade de auto-cargo, a Dazzling lê o texto das mensagens postadas **somente nesses canais específicos**, apenas para detectar se uma mensagem contém um link de convite de servidor do Discord (Partner), ou se corresponde ao texto gatilho configurado (auto-cargo). Se nenhuma condição for atendida, nada acontece.
   - A Dazzling **não** lê, processa, nem armazena conteúdo de mensagens de nenhum outro canal, para nenhuma outra finalidade.
   - O texto dessas mensagens nunca é salvo em nosso banco de dados nem escrito em nenhum registro, exceto o texto gatilho que você mesmo configurou para a funcionalidade de auto-cargo (veja a Seção 1.1), que é diferente das mensagens que os membros escrevem depois para corresponder a ele.
 - **Envio por Webhook**: se um administrador de servidor escolher enviar um embed com a opção de Webhook (para mostrar um nome e/ou avatar diferente do bot), a Dazzling cria ou reutiliza um webhook do Discord nesse canal para enviar a mensagem. Esse webhook é criado e gerenciado inteiramente pelo Discord; nós não armazenamos seu ID, token, nem nenhum dado relacionado em nosso banco de dados.
+- **Reações na mensagem de auto-cargo (somente no modo gatilho por reação)**: se um administrador de servidor configurar o modo gatilho por reação da funcionalidade de auto-cargo, a Dazzling vigia as reações da mensagem específica que publicou para essa finalidade, para detectar quem reagiu e dar a essa pessoa o cargo configurado. Logo em seguida, a Dazzling remove a reação dessa pessoa da mensagem (para que a reação compartilhada continue disponível para o resto usar) - isso exige a permissão "Gerenciar Mensagens" nesse canal. Nenhum dado da reação é armazenado; ela só é lida e usada no momento.
 
 ---
 
@@ -79,7 +81,7 @@ O console do nosso provedor de hospedagem não mantém um histórico permanente 
 ## 4. Retenção e Exclusão de Dados
 
 - Os dados vinculados a um servidor são mantidos enquanto a Dazzling continuar sendo membro desse servidor, sem data de expiração fixa.
-- **Exclusão automática**: se a Dazzling for removida de um servidor (expulsa, ou o servidor for excluído), todos os dados associados a esse servidor — cada embed salvo, configuração de Boas-vindas/Boost/Despedida, configuração de Partner, configuração de auto-cargo, e contadores de alianças — são **excluídos automática e imediatamente** do nosso banco de dados. Isso não acontece se um servidor apenas sofrer uma queda temporária do Discord; a Dazzling só exclui dados quando realmente deixou o servidor.
+- **Exclusão automática**: se a Dazzling for removida de um servidor (expulsa, ou o servidor for excluído), todos os dados associados a esse servidor - cada embed salvo, configuração de Boas-vindas/Boost/Despedida, configuração de Partner, configuração de auto-cargo, e contadores de alianças - são **excluídos automática e imediatamente** do nosso banco de dados. Isso não acontece se um servidor apenas sofrer uma queda temporária do Discord; a Dazzling só exclui dados quando realmente deixou o servidor.
 - **Exclusão manual**: qualquer usuário pode excluir seus próprios embeds salvos a qualquer momento usando `/embed delete`, sem precisar remover o bot do servidor. Um administrador do servidor pode apagar a configuração de auto-cargo a qualquer momento usando `/autorole` com sua opção `disable`.
 - O conteúdo de mensagens lido nos canais de alianças do Partner e de auto-cargo, e os dados de webhooks (Seção 1.4), nunca são armazenados, então não há nada para excluir ali.
 - **Se a Dazzling for descontinuada permanentemente**, faremos um esforço razoável para excluir todos os dados restantes dentro de um prazo razoável após o Serviço ser encerrado.
@@ -107,7 +109,7 @@ Dependendo de onde você mora, você pode ter direitos sobre seus dados pessoais
 
 ## 8. Doações
 
-A Dazzling pode oferecer uma forma de apoiar voluntariamente seu desenvolvimento através do Patreon. As doações são processadas inteiramente pelo Patreon, e qualquer informação de pagamento ou cobrança que você fornecer é gerenciada pelo Patreon sob sua própria Política de Privacidade — nós não recebemos nem armazenamos seus dados de pagamento.
+A Dazzling pode oferecer uma forma de apoiar voluntariamente seu desenvolvimento através do Patreon. As doações são processadas inteiramente pelo Patreon, e qualquer informação de pagamento ou cobrança que você fornecer é gerenciada pelo Patreon sob sua própria Política de Privacidade - nós não recebemos nem armazenamos seus dados de pagamento.
 
 ---
 

@@ -60,7 +60,7 @@ Podemos oferecer uma forma para que os usuários apoiem voluntariamente o desenv
 
 O nome "Dazzling", sua marca associada, e seu código-fonte pertencem ao Desenvolvedor, exceto quaisquer componentes de terceiros (como a API do Discord ou bibliotecas de código aberto) usados para construí-la, que continuam sendo propriedade de seus respectivos donos.
 
-A arte do ícone e do banner da Dazzling foi criada pelo artista **matshko**, que mantém todos os direitos sobre elas. Este crédito é dado aqui em reconhecimento a esse trabalho. Reutilizar, modificar ou redistribuir essa arte fora da Dazzling - para qualquer outro projeto, produto ou finalidade - requer a permissão separada do artista.
+A arte do ícone e do banner da Dazzling foi criada pelo artista **nyozoru**, que mantém todos os direitos sobre elas. Este crédito é dado aqui em reconhecimento a esse trabalho. Reutilizar, modificar ou redistribuir essa arte fora da Dazzling - para qualquer outro projeto, produto ou finalidade - requer a permissão separada do artista.
 
 Estes Termos não concedem a você nenhuma licença para usar o nome, a marca, ou a arte do ícone/banner da Dazzling fora do uso normal do Serviço.
 

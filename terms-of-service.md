@@ -58,7 +58,7 @@ We may offer a way for users to voluntarily support the development of Dazzling 
 
 The name "Dazzling," its associated branding, and its source code are owned by the Developer, except for any third-party components (such as the Discord API or open-source libraries) used to build it, which remain the property of their respective owners.
 
-Dazzling's icon and banner artwork were created by the artist **matshko**, who retains all rights to them. This credit is provided here in recognition of that work. Reusing, modifying, or redistributing this artwork outside of Dazzling — for any other project, product, or purpose — requires the artist's separate permission.
+Dazzling's icon and banner artwork were created by the artist **nyozoru**, who retains all rights to them. This credit is provided here in recognition of that work. Reusing, modifying, or redistributing this artwork outside of Dazzling — for any other project, product, or purpose — requires the artist's separate permission.
 
 These Terms do not grant you any license to use Dazzling's name, branding, or icon/banner artwork outside of normal use of the Service.
 
